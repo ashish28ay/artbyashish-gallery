@@ -10,12 +10,12 @@ export const CONFIG = {
   //    Leave projectId empty ("") and the site will simply read
   //    data/content.json instead (no admin panel saving).
   firebase: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    storageBucket: "",
-    messagingSenderId: "",
-    appId: ""
+    apiKey: "AIzaSyCjK_am7F28X-ODOqrix7W6DIMTB29IM1k",
+    authDomain: "artbyashish-11731.firebaseapp.com",
+    projectId: "artbyashish-11731",
+    storageBucket: "artbyashish-11731.firebasestorage.app",
+    messagingSenderId: "155521265538",
+    appId: "1:155521265538:web:2228bb9a516971b52c299b"
   },
 
   // 2) CLOUDINARY — used by the admin panel to upload painting photos.
@@ -23,6 +23,6 @@ export const CONFIG = {
   //    uploadPreset: create an UNSIGNED preset (see README step 4) and paste its name.
   cloudinary: {
     cloudName: "ddvmhldwx",
-    uploadPreset: ""
+    uploadPreset: "u6xvvgd9"
   }
 };
