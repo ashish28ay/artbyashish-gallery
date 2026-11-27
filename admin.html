@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin — Gallery</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <!-- Login -->
+  <section class="login" id="loginView" hidden>
+    <form class="login-box" id="loginForm">
+      <h1>Gallery Admin</h1>
+      <p class="muted">Sign in to edit paintings and website content.</p>
+      <label>Email<input type="email" id="loginEmail" required autocomplete="username"></label>
+      <label>Password<input type="password" id="loginPass" required autocomplete="current-password"></label>
+      <button class="btn primary" type="submit" id="loginBtn">Sign in</button>
+      <button class="btn link" type="button" id="forgotBtn">Forgot password?</button>
+      <p class="msg" id="loginMsg"></p>
+    </form>
+  </section>
+
+  <!-- Editor -->
+  <section id="appView" hidden>
+    <header class="bar">
+      <strong class="bar-title">Gallery Admin</strong>
+      <nav class="tabs" id="tabs">
+        <button data-tab="paintings" class="on">Paintings</button>
+        <button data-tab="text">Website text</button>
+        <button data-tab="media">Photos & contact</button>
+        <button data-tab="g3d">3D gallery</button>
+        <button data-tab="backup">Backup</button>
+      </nav>
+      <div class="bar-right">
+        <a href="index.html" target="_blank" class="btn small">View site ↗</a>
+        <span class="dirty" id="dirty" hidden>Unsaved changes</span>
+        <button class="btn primary" id="saveBtn">Save & publish</button>
+        <button class="btn small ghost" id="signOutBtn">Sign out</button>
+      </div>
+    </header>
+    <div class="notice" id="notice" hidden></div>
+
+    <main>
+      <div class="tab" id="tab-paintings">
+        <div class="split">
+          <aside class="plist">
+            <button class="btn primary block" id="addPainting">+ Add painting</button>
+            <input type="search" id="pSearch" placeholder="Search paintings…">
+            <ol id="pList"></ol>
+          </aside>
+          <section class="peditor" id="pEditor"></section>
+        </div>
+      </div>
+      <div class="tab" id="tab-text" hidden></div>
+      <div class="tab" id="tab-media" hidden></div>
+      <div class="tab" id="tab-g3d" hidden></div>
+      <div class="tab" id="tab-backup" hidden>
+        <div class="card">
+          <h2>Backup & restore</h2>
+          <p class="muted">Download a copy of everything (paintings + all text) as one file. Keep it safe — you can restore it any time.</p>
+          <div class="row">
+            <button class="btn" id="dlBtn">Download backup (content.json)</button>
+            <label class="btn">Restore from file…<input type="file" id="importFile" accept=".json,application/json" hidden></label>
+            <button class="btn ghost" id="starterBtn">Load starter content</button>
+          </div>
+          <p class="muted small">Restoring or loading starter content only changes this editor. Nothing goes live until you press <b>Save & publish</b>.</p>
+        </div>
+      </div>
+    </main>
+  </section>
+
+  <div class="toast" id="toast"></div>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

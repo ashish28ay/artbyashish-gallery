@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Abstract Canvas — Original Abstract Art</title>
+  <meta name="description" content="Original abstract paintings handcrafted in India. Walk through the 3D gallery, explore the collection and order on WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://res.cloudinary.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <a href="#home" class="brand" id="brand"></a>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="gallery.html" class="nav-3d">3D Gallery</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="top-actions">
+      <a href="#" class="cart-btn" data-open-cart aria-label="Open cart">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="hero" id="home">
+      <div class="hero-bg" id="heroBg"></div>
+      <div class="hero-inner">
+        <p class="eyebrow" id="heroTagline"></p>
+        <h1 class="hero-title"><span id="heroT1"></span><br><span id="heroT2"></span> <em id="heroHi"></em></h1>
+        <p class="hero-sub" id="heroSub"></p>
+        <div class="hero-cta">
+          <a href="gallery.html" class="btn btn-gold" id="heroGalleryBtn">Enter the 3D Gallery</a>
+          <a href="#shop" class="btn btn-ghost">Shop Paintings</a>
+        </div>
+        <p class="hero-stats" id="heroStats"></p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+    <section class="section gallery-cta">
+      <a class="g3d-card" href="gallery.html" id="g3dCard">
+        <div class="g3d-visual" id="g3dVisual"></div>
+        <div class="g3d-text">
+          <p class="eyebrow" id="g3dEyebrow"></p>
+          <h2 id="g3dTitle"></h2>
+          <p id="g3dText"></p>
+          <span class="btn btn-gold" id="g3dBtn"></span>
+        </div>
+      </a>
+    </section>
+
+    <section class="section" id="featured">
+      <div class="sec-head">
+        <div><p class="eyebrow">Curated Picks</p><h2>Featured <em>Collection</em></h2></div>
+        <a href="#shop" class="link-arrow">View all paintings →</a>
+      </div>
+      <div class="grid" id="featuredGrid"></div>
+    </section>
+
+    <section class="quote" id="quoteSec">
+      <blockquote id="quote"></blockquote>
+      <cite id="quoteBy"></cite>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="sec-head">
+        <div><p class="eyebrow">The Work</p><h2>From the <em>Studio</em></h2></div>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="shopGrid"></div>
+      <div class="center"><button class="btn btn-ghost" id="loadMore">Load more</button></div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="sec-head"><div><p class="eyebrow">The Process</p><h2>How a painting <em>comes to life</em></h2></div></div>
+      <div class="steps" id="steps"></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-photo"><img id="artistPhoto" alt=""></div>
+      <div class="about-text">
+        <p class="eyebrow">The Artist</p>
+        <h2>Behind the <em>Canvas</em></h2>
+        <p id="bio1"></p>
+        <p id="bio2"></p>
+        <p class="about-name" id="artistName"></p>
+        <div class="stats" id="artistStats"></div>
+      </div>
+    </section>
+
+    <section class="section insta" id="insta">
+      <div class="sec-head">
+        <div><p class="eyebrow">On Instagram</p><h2>Follow the <em>Studio</em></h2></div>
+        <a class="link-arrow" id="instaLink" target="_blank" rel="noopener"></a>
+      </div>
+      <div class="insta-grid" id="instaGrid"></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="sec-head"><div><p class="eyebrow">Get in touch</p><h2>Buy, commission, or <em>just say hello</em></h2></div></div>
+      <div class="contact-cards" id="contactCards"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-cols">
+      <div><div class="brand" id="footBrand"></div><p id="footTag"></p></div>
+      <div><h4>Navigate</h4><a href="#home">Home</a><a href="gallery.html">3D Gallery</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div><h4>Connect</h4><a id="fWa" target="_blank" rel="noopener">WhatsApp</a><a id="fIg" target="_blank" rel="noopener">Instagram</a><a id="fMail">Email</a></div>
+    </div>
+    <p class="copy" id="copy"></p>
+  </footer>
+
+  <script type="module" src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>3D Gallery — The Abstract Canvas</title>
+  <meta name="description" content="Walk through a 3D exhibition of original abstract paintings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://res.cloudinary.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/gallery.css">
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body class="g3d">
+  <div id="stage"></div>
+
+  <!-- Loading / welcome screen -->
+  <div class="intro" id="intro">
+    <div class="intro-box">
+      <p class="eyebrow">Virtual Exhibition</p>
+      <h1 id="introTitle">The Abstract Canvas</h1>
+      <p class="intro-sub" id="introSub"></p>
+      <div class="progress"><div id="progressBar"></div></div>
+      <p class="intro-status" id="introStatus">Hanging the paintings…</p>
+      <button class="btn btn-gold" id="enterBtn" disabled>Enter Gallery</button>
+      <div class="howto">
+        <div class="howto-desk"><b>W A S D</b> or <b>arrow keys</b> to walk · <b>drag</b> to look around · <b>click</b> a painting</div>
+        <div class="howto-touch"><b>Joystick</b> to walk · <b>swipe</b> to look around · <b>tap</b> a painting</div>
+        <div>Or use <b>‹ ›</b> at the bottom for a guided tour</div>
+      </div>
+      <a class="intro-skip" href="index.html#shop">Prefer a simple list? View the shop →</a>
+    </div>
+  </div>
+
+  <!-- HUD -->
+  <header class="hud-top">
+    <a href="index.html" class="hud-btn" aria-label="Back to website">← <span>Website</span></a>
+    <div class="hud-title" id="hudTitle"></div>
+    <a href="#" class="hud-btn cart-btn" data-open-cart aria-label="Open cart">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="cart-count" data-cart-count>0</span>
+    </a>
+  </header>
+
+  <div class="hover-tip" id="hoverTip"></div>
+
+  <div class="hud-bottom">
+    <button class="tour-btn" id="prevBtn" aria-label="Previous painting">‹</button>
+    <button class="tour-label" id="tourLabel">Guided tour</button>
+    <button class="tour-btn" id="nextBtn" aria-label="Next painting">›</button>
+  </div>
+
+  <div class="joystick" id="joystick" aria-hidden="true"><div class="knob" id="knob"></div></div>
+
+  <noscript><p class="load-error">This 3D gallery needs JavaScript. <a href="index.html#shop">View the shop instead</a>.</p></noscript>
+  <script type="module" src="js/gallery3d.js"></script>
+</body>
+</html>
