@@ -6,8 +6,10 @@ const $ = (id) => document.getElementById(id);
 const PER_PAGE = 12;
 
 function brandHTML(c) {
-  return `<span class="brand-name">${esc(c.site.brandName)}</span>` +
-    (c.site.signatureImg ? `<img class="brand-sig" src="${esc(img(c.site.signatureImg, 400))}" alt="${esc(c.site.artistName)}">` : '');
+  if (c.site.signatureImg) {
+    return `<img class="brand-logo" src="${esc(img(c.site.signatureImg, 600))}" alt="${esc(c.site.brandName)}">`;
+  }
+  return `<span class="brand-name">${esc(c.site.brandName)}</span>`;
 }
 
 function card(p) {
